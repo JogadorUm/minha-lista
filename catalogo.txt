@@ -7,6 +7,6 @@ ponte: https://jogadorum.github.io/minha-lista/Player.html
 # Liga as fileiras do TMDB (Populares, Mais bem avaliados, Em cartaz/No ar, gêneros) e a busca de qualquer título.
 tmdb: sim
 
-# Títulos extras, opcionais (separador |):
-# FILME:  f|Título|ID do TMDB|pôster (opcional)|Gêneros|link direto (opcional)
-# SÉRIE:  s|Título|ID do TMDB|pôster (opcional)|Gêneros|episódios por temporada (opcional)
+# Listas de IDs do TMDB que o fornecedor tem: o app mostra só esses títulos.
+filmes: https://mgeb.space/api/movie
+series: https://mgeb.space/api/series
