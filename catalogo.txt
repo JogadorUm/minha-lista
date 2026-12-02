@@ -1,0 +1,12 @@
+# Catálogo Drekz TV. Linhas que começam com # são comentários.
+# O app lê este arquivo (JogadorUm/minha-lista, ramo main) e nenhum outro endereço.
+
+# Página que abre o player (precisa estar em jogadorum.github.io). Confira maiúsculas: Player.html
+ponte: https://jogadorum.github.io/minha-lista/Player.html
+
+# Liga as fileiras do TMDB (Populares, Mais bem avaliados, Em cartaz/No ar, gêneros) e a busca de qualquer título.
+tmdb: sim
+
+# Títulos extras, opcionais (separador |):
+# FILME:  f|Título|ID do TMDB|pôster (opcional)|Gêneros|link direto (opcional)
+# SÉRIE:  s|Título|ID do TMDB|pôster (opcional)|Gêneros|episódios por temporada (opcional)
